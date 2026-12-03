@@ -54,5 +54,7 @@ skipHomepageUpdate: false
 assignees:
   - ajhalili2006
 
+runner: namespace-profile-upptime
+
 # Upptime also supports notifications, assigning issues, and more
 # See https://upptime.js.org/docs/configuration
